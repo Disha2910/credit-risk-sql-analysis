@@ -4,8 +4,7 @@ SQL analysis of credit bureau data for 51,336 loan applicants, using MySQL.
 
 ## Results
 ![SQL Results 1](sql-results.png)
-![SQL Results 2](sql-results-2.png)
-
+![Approved Flag Results](sql-approved-flag.png)
 ## Objective
 Find which customer groups have higher or lower credit scores and delinquency.
 
